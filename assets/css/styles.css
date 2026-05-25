@@ -24,10 +24,10 @@
   --c-gold: #c9a86a;           /* warm gold accent */
   --c-emerald: #2e7d5b;        /* turf accent */
 
-  /* Typography */
-  --f-serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-  --f-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --f-display: "Cormorant Garamond", Georgia, serif;
+  /* Typography — matches thebasegoa.in (Oswald everywhere) */
+  --f-serif: "Oswald", sans-serif;
+  --f-sans:  "Oswald", sans-serif;
+  --f-display: "Oswald", sans-serif;
 
   /* Spacing scale */
   --s-1: .25rem;
