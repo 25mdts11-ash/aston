@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Base Goa — Goa's Premium Futsal &amp; Football Arena</title>
+  <meta name="description" content="The Base Goa is South Goa's premium FIFA-certified futsal and football arena. Welcoming, world-class, and built for everyone who loves the beautiful game." />
+
+  <link rel="icon" href="https://thebasegoa.in/wp-content/uploads/2021/02/the-base-goa-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="is-hero-light">
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="The Base Goa, home">
+        <span class="brand-mark">B</span>
+        <span>
+          The Base Goa
+          <span class="brand-tag">Futsal · Football · Goa</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" class="is-active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="news.html">Our News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Book a Slot
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu" id="navToggle"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="nav-overlay" id="navOverlay"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Mobile menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Our Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="news.html">Our News</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li style="margin-top:1rem"><a href="contact.html" class="btn btn-primary">Book a Slot</a></li>
+    </ul>
+  </aside>
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero" id="hero" aria-label="Featured">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide is-active" data-img style="background-image:url('https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Goa-Arena.png');"></div>
+      <div class="hero-slide" data-img style="background-image:url('https://thebasegoa.in/wp-content/uploads/2021/06/Costa-Brothers.png');"></div>
+      <div class="hero-slide" data-img style="background-image:url('https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Reception-Block.png');"></div>
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">South Goa · Est. 2021</span>
+      <h1 class="hero-title">A home for the <em>beautiful</em> game.</h1>
+      <p class="hero-desc">
+        Goa's premium FIFA-certified futsal &amp; football arena —
+        designed to welcome players, families and friends with the
+        warmth of a home and the quality of a world-class pitch.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Book your slot
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="services.html" class="btn btn-ghost btn-ghost--light">Explore the arena</a>
+      </div>
+    </div>
+
+    <span class="scroll-cue" aria-hidden="true"></span>
+
+    <!-- Slider control bar -->
+    <div class="hero-meta">
+      <div class="container hero-meta-inner">
+        <div class="hero-pager">
+          <span id="slideNum">01</span>
+          <span class="hero-pager-track" id="pagerTrack"></span>
+          <span>03</span>
+        </div>
+        <p class="hero-caption" id="slideCaption">The Arena — our pride and joy</p>
+        <div class="hero-controls">
+          <button class="hero-btn" id="prevSlide" aria-label="Previous slide">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="hero-btn" id="nextSlide" aria-label="Next slide">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Welcome / Intro ===================== -->
+  <section class="section">
+    <div class="container welcome">
+      <div class="welcome-media" data-rise>
+        <img src="https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Goa-Arena.png" alt="The Base Goa football arena" loading="lazy" />
+        <div class="welcome-stat">
+          <strong>FIFA</strong>
+          <span>Certified turf<br/>quality &amp; grip</span>
+        </div>
+      </div>
+
+      <div data-rise>
+        <span class="eyebrow">Welcome to The Base</span>
+        <h2 class="section-title">Where Goa's love for football<br/>finds a home.</h2>
+        <p class="lead">
+          Tucked into Seraulim, South Goa, The Base is more than a pitch —
+          it's a place to gather, breathe, and play. We built it for everyone:
+          for friends after work, for kids chasing dreams, for families who
+          want a warm afternoon out, and for clubs preparing for the big game.
+        </p>
+        <p>
+          The turf is FIFA-certified. The vibe is unmistakably Goan —
+          chilled, welcoming, generous. Step in and feel at home from
+          the very first whistle.
+        </p>
+        <div class="hero-actions" style="margin-top:1.6rem">
+          <a href="about.html" class="btn btn-ghost">Our story
+            <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Highlights / cards ===================== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What you'll find here</span>
+        <h2 class="section-title">Built for the game.<br/>Designed for you.</h2>
+        <p class="section-sub">A world-class arena wrapped in the gentle, welcoming feel of South Goa — comfort, care and quality, in equal measure.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>
+            </svg>
+          </div>
+          <h3>FIFA-Certified Turf</h3>
+          <p>Premium playing surface engineered for true ball roll, kind landings and the kind of grip that lets you focus on the game, not the ground.</p>
+        </article>
+
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M3 21V8l9-5 9 5v13"/>
+              <path d="M9 21v-7h6v7"/>
+            </svg>
+          </div>
+          <h3>A Reception that Hosts</h3>
+          <p>Cool drinks, free Wi-Fi, video games and chill vibes — a clubhouse where your friends, parents and teammates feel just as welcome as you.</p>
+        </article>
+
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M16 11a4 4 0 10-8 0"/>
+              <path d="M2 21v-2a4 4 0 014-4h12a4 4 0 014 4v2"/>
+              <circle cx="12" cy="7" r="3"/>
+            </svg>
+          </div>
+          <h3>Academy Programmes</h3>
+          <p>Structured training for young players — building confidence, fitness and a lifelong love for the game with experienced local coaches.</p>
+        </article>
+
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="6" width="18" height="13" rx="2"/>
+              <path d="M3 10h18M8 3v4M16 3v4"/>
+            </svg>
+          </div>
+          <h3>Open Every Day</h3>
+          <p>06:00 am to midnight, seven days a week. Whether it's an early morning run-out or a Friday-night five-a-side, the Base is ready for you.</p>
+        </article>
+
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>
+            </svg>
+          </div>
+          <h3>Accessible to Everyone</h3>
+          <p>Wheelchair-friendly entrance and parking. We believe a great arena belongs to the whole community — no exceptions.</p>
+        </article>
+
+        <article class="card" data-rise>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Heart of South Goa</h3>
+          <p>A short drive from Margao, in the heart of Seraulim — easy to find, easier to love. Goa's hospitality, on and off the pitch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Showcase: original 3 slides as feature blocks ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">A closer look</span>
+        <h2 class="section-title">The Base, in three chapters.</h2>
+        <p class="section-sub">The arena that started it all, the brothers behind it, and the welcoming reception waiting to greet you.</p>
+      </div>
+
+      <div class="showcase">
+        <a class="showcase-card" href="services.html" data-rise>
+          <img src="https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Goa-Arena.png" alt="The Base Goa Arena" loading="lazy" />
+          <div class="showcase-body">
+            <h3>The Arena</h3>
+            <p>Designed to please you and every football lover — come and enjoy the beautiful game with us.</p>
+            <span class="showcase-link">Explore <span class="arrow">→</span></span>
+          </div>
+        </a>
+
+        <a class="showcase-card" href="about.html" data-rise>
+          <img src="https://thebasegoa.in/wp-content/uploads/2021/06/Costa-Brothers.png" alt="The Costa Brothers" loading="lazy" />
+          <div class="showcase-body">
+            <h3>The Costa Brothers</h3>
+            <p>Shawn &amp; Sherwyn — two young sports enthusiasts from Seraulim, South Goa, born into a family of football lovers.</p>
+            <span class="showcase-link">Their story <span class="arrow">→</span></span>
+          </div>
+        </a>
+
+        <a class="showcase-card" href="services.html" data-rise>
+          <img src="https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Reception-Block.png" alt="The Base Goa Reception Area" loading="lazy" />
+          <div class="showcase-body">
+            <h3>Reception Area</h3>
+            <p>Chill vibes, a fridge full of beverages, video games, and a warm welcome — every single time.</p>
+            <span class="showcase-link">What's inside <span class="arrow">→</span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Latest News ===================== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">From the journal</span>
+        <h2 class="section-title">Latest News &amp; Posts</h2>
+        <p class="section-sub">Stories, updates and reflections from life around the arena.</p>
+      </div>
+
+      <div class="posts">
+        <article class="post" data-rise>
+          <div class="post-media">
+            <img src="https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Goa-Arena.png" alt="" loading="lazy" />
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span class="tag">Academy</span>
+              <span>27 Feb 2022</span>
+            </div>
+            <h3>The Base Goa Football Academy</h3>
+            <p>The social, physical and mental health benefits of football training for children — and why we built TBGFA the way we did.</p>
+            <a href="news.html" class="post-link">Read more
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="post" data-rise>
+          <div class="post-media">
+            <img src="https://thebasegoa.in/wp-content/uploads/2021/06/Costa-Brothers.png" alt="" loading="lazy" />
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span class="tag">Story</span>
+              <span>The Costa Brothers</span>
+            </div>
+            <h3>From a family of football lovers to a home for the game.</h3>
+            <p>Influenced by their father's belief in better facilities for Goa's youth, Shawn and Sherwyn brought The Base to life.</p>
+            <a href="about.html" class="post-link">Read more
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="post" data-rise>
+          <div class="post-media">
+            <img src="https://thebasegoa.in/wp-content/uploads/2021/06/The-Base-Reception-Block.png" alt="" loading="lazy" />
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span class="tag">Visit Us</span>
+              <span>Open daily 6am – 12am</span>
+            </div>
+            <h3>Plan a visit — the Base is open all year.</h3>
+            <p>From early morning run-outs to friendly evening five-a-sides, our doors and our turf are always ready for you.</p>
+            <a href="contact.html" class="post-link">Read more
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA banner ===================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-banner" data-rise>
+        <div>
+          <span class="eyebrow" style="color:#f6c8a3">Come play with us</span>
+          <h2>Bring your team.<br/>Bring your family.<br/>Bring your boots.</h2>
+          <p>Whether it's a casual kickabout or a tournament — we'll set the turf, the music and a cold drink. You bring the goals.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary">Book a Slot
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="tel:+918459576768" class="btn btn-ghost btn-ghost--light">+91 84 59 57 67 68</a>
+          </div>
+        </div>
+        <div>
+          <ul class="hours-list" style="color:rgba(251,247,238,.85)">
+            <li><strong style="color:#fbf7ee">Mon – Fri</strong><span>6:00 am – 12:00 am</span></li>
+            <li><strong style="color:#fbf7ee">Saturday</strong><span>6:00 am – 12:00 am</span></li>
+            <li><strong style="color:#fbf7ee">Sunday</strong><span>6:00 am – 12:00 am</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">B</span>
+            <span>The Base Goa <span class="brand-tag">Futsal · Football · Goa</span></span>
+          </a>
+          <p>Goa's premium FIFA-certified futsal &amp; football arena. A welcoming home for the beautiful game in South Goa.</p>
+          <div class="socials" aria-label="Social links">
+            <a href="https://www.facebook.com/base.goa/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/thebasegoa/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://wa.me/918459576768" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 3.9A10 10 0 003.6 16.5L2 22l5.7-1.5A10 10 0 1020 3.9zM12 20a8 8 0 01-4.1-1.1l-.3-.2-3.4.9.9-3.3-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1-.7.8-.8 1-.3.1-.5 0a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-1 2.3c0 1.4 1 2.7 1.2 2.9s2.1 3.2 5.1 4.5a17 17 0 001.7.6c.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4s.3-1.2.2-1.4-.2-.2-.4-.3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Seraulim, Duncolim,<br/>Margao, Salcete,<br/>GOA 403708</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+918459576768">+91 84 59 57 67 68</a></li>
+            <li><a href="mailto:thebasegoa@gmail.com">thebasegoa@gmail.com</a></li>
+            <li>Open daily · 6 am – 12 am</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="news.html">Our News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="legal">
+        <span>© <span id="year"></span> The Base Goa. All rights reserved.</span>
+        <span>Goa's Premium Futsal &amp; Football Arena</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
