@@ -5,29 +5,30 @@
 
 /* ---------- Design tokens ---------- */
 :root {
-  /* Palette — Goa: ocean teal, sun-warm sand, terracotta sunset, turf emerald */
-  --c-bg: #fbf7ee;             /* warm sand / cream background */
-  --c-bg-alt: #f4ecdb;         /* slightly deeper cream for sections */
-  --c-surface: #ffffff;        /* cards / panels */
-  --c-ink: #14201f;            /* near-black, warm */
-  --c-ink-soft: #4a5957;       /* secondary text */
-  --c-ink-muted: #8a948f;      /* tertiary / meta */
-  --c-line: #e6dcc6;           /* hairline borders */
+  /* Palette — Studio Namma inspired: dark, minimal, yellow accent */
+  --c-bg: #111111;             /* dark background */
+  --c-bg-alt: #1a1a1a;        /* slightly lighter dark for sections */
+  --c-surface: #1e1e1e;       /* cards / panels */
+  --c-ink: #e4e4e4;           /* light text on dark */
+  --c-ink-soft: #b0b0b0;      /* secondary text */
+  --c-ink-muted: #777777;     /* tertiary / meta */
+  --c-line: #333333;          /* borders */
 
-  --c-teal-900: #0a3a37;       /* deep ocean */
-  --c-teal-700: #0d4f4a;       /* primary teal */
-  --c-teal-500: #176d63;
-  --c-teal-50:  #e8f1ee;
+  --c-teal-900: #000000;       /* deep black */
+  --c-teal-700: #f9fe02;       /* yellow accent (primary) */
+  --c-teal-500: #f9fe02;
+  --c-teal-50:  #1a1a0a;
 
-  --c-coral: #d76a4a;          /* sunset terracotta — primary CTA */
-  --c-coral-dark: #b8542f;
-  --c-gold: #c9a86a;           /* warm gold accent */
-  --c-emerald: #2e7d5b;        /* turf accent */
+  --c-coral: #f9fe02;          /* yellow — primary CTA */
+  --c-coral-dark: #d4d900;
+  --c-gold: #f9fe02;           /* yellow accent */
+  --c-emerald: #f9fe02;        /* accent */
 
-  /* Typography */
-  --f-serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-  --f-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --f-display: "Cormorant Garamond", Georgia, serif;
+  /* Typography — Studio Namma style (Bebas Neue for headings, Space Grotesk for body, Space Mono for labels) */
+  --f-serif: "Bebas Neue", sans-serif;
+  --f-sans:  "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --f-display: "Bebas Neue", sans-serif;
+  --f-mono: "Space Mono", monospace;
 
   /* Spacing scale */
   --s-1: .25rem;
@@ -43,9 +44,9 @@
 
   /* Layout */
   --container: 1200px;
-  --radius-sm: 6px;
-  --radius:    14px;
-  --radius-lg: 22px;
+  --radius-sm: 4px;
+  --radius:    6px;
+  --radius-lg: 8px;
 
   /* Shadow / elevation */
   --shadow-sm: 0 1px 2px rgba(20, 32, 31, .06), 0 2px 6px rgba(20, 32, 31, .04);
@@ -70,7 +71,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 img { max-width: 100%; display: block; height: auto; }
-a { color: var(--c-teal-700); text-decoration: none; transition: color .25s var(--ease); }
+a { color: var(--c-ink); text-decoration: none; transition: color .25s var(--ease); }
 a:hover { color: var(--c-coral); }
 button { font: inherit; cursor: pointer; }
 :focus-visible {
@@ -82,16 +83,17 @@ button { font: inherit; cursor: pointer; }
 /* ---------- Typography ---------- */
 h1, h2, h3, h4 {
   font-family: var(--f-display);
-  font-weight: 500;
-  letter-spacing: -.01em;
+  font-weight: 400;
+  letter-spacing: -.04em;
   color: var(--c-ink);
   margin: 0 0 var(--s-4);
-  line-height: 1.15;
+  line-height: 1.0;
+  text-transform: uppercase;
 }
-h1 { font-size: clamp(2.6rem, 5vw, 4.6rem); }
-h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); }
-h3 { font-size: clamp(1.4rem, 2vw, 1.8rem); }
-h4 { font-size: 1.15rem; font-weight: 600; font-family: var(--f-sans); letter-spacing: .01em; }
+h1 { font-size: clamp(3.5rem, 8vw, 9.5rem); letter-spacing: -.06em; line-height: 0.85; }
+h2 { font-size: clamp(2.5rem, 5vw, 7rem); letter-spacing: -.04em; line-height: 0.9; }
+h3 { font-size: clamp(1.6rem, 3vw, 3rem); letter-spacing: -.02em; }
+h4 { font-size: 1.4rem; font-weight: 400; font-family: var(--f-display); letter-spacing: -.01em; }
 
 p  { margin: 0 0 var(--s-4); color: var(--c-ink-soft); }
 p.lead {
@@ -104,10 +106,10 @@ p.lead {
   display: inline-flex;
   align-items: center;
   gap: .6rem;
-  font-family: var(--f-sans);
+  font-family: var(--f-mono, var(--f-sans));
   font-size: .76rem;
-  font-weight: 600;
-  letter-spacing: .22em;
+  font-weight: 400;
+  letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--c-coral);
   margin-bottom: var(--s-4);
@@ -140,11 +142,11 @@ p.lead {
 .section--tight { padding: var(--s-8) 0; }
 .section--cream { background: var(--c-bg-alt); }
 .section--ink {
-  background: var(--c-teal-900);
-  color: #f3ebd8;
+  background: #000000;
+  color: #e4e4e4;
 }
-.section--ink h1, .section--ink h2, .section--ink h3 { color: #fbf7ee; }
-.section--ink p { color: rgba(243, 235, 216, .8); }
+.section--ink h1, .section--ink h2, .section--ink h3 { color: #e4e4e4; }
+.section--ink p { color: rgba(228, 228, 228, .8); }
 
 .section-head {
   display: flex;
@@ -160,7 +162,7 @@ p.lead {
   align-items: center;
   gap: .55rem;
   padding: .95rem 1.6rem;
-  border-radius: 999px;
+  border-radius: var(--radius);
   font-weight: 600;
   font-size: .92rem;
   letter-spacing: .02em;
@@ -169,17 +171,18 @@ p.lead {
               color .25s var(--ease), border-color .25s var(--ease),
               box-shadow .25s var(--ease);
   white-space: nowrap;
+  text-transform: uppercase;
 }
 .btn-primary {
   background: var(--c-coral);
-  color: #fff;
-  box-shadow: 0 6px 18px rgba(215, 106, 74, .35);
+  color: #000;
+  box-shadow: none;
 }
 .btn-primary:hover {
   background: var(--c-coral-dark);
-  color: #fff;
+  color: #000;
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(215, 106, 74, .42);
+  box-shadow: 0 10px 24px rgba(249, 254, 2, .25);
 }
 .btn-ghost {
   background: transparent;
@@ -214,10 +217,10 @@ p.lead {
 }
 .site-header.is-scrolled,
 .site-header.is-solid {
-  background: rgba(251, 247, 238, .92);
+  background: rgba(17, 17, 17, .95);
   backdrop-filter: saturate(140%) blur(14px);
   -webkit-backdrop-filter: saturate(140%) blur(14px);
-  box-shadow: 0 1px 0 rgba(20, 32, 31, .06);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .06);
   padding: .7rem 0;
 }
 .nav {
@@ -237,18 +240,18 @@ p.lead {
   letter-spacing: .01em;
   line-height: 1;
 }
-.is-hero-light .brand { color: #fbf7ee; }
+.is-hero-light .brand { color: #e4e4e4; }
 .is-hero-light.is-scrolled .brand { color: var(--c-ink); }
 .brand-mark {
   width: 38px; height: 38px;
   border-radius: 50%;
   display: grid; place-items: center;
   background: var(--c-coral);
-  color: #fff;
+  color: #000;
   font-family: var(--f-display);
   font-weight: 700;
   font-size: 1.05rem;
-  box-shadow: 0 4px 12px rgba(215, 106, 74, .35);
+  box-shadow: none;
 }
 .brand-tag {
   font-size: .65rem;
@@ -301,9 +304,9 @@ p.lead {
 .nav-toggle {
   display: none;
   width: 42px; height: 42px;
-  border: 1px solid rgba(20, 32, 31, .18);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, .6);
+  border: 1px solid rgba(228, 228, 228, .2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, .05);
   align-items: center;
   justify-content: center;
 }
@@ -667,11 +670,8 @@ p.lead {
 
 /* ---------- CTA banner ---------- */
 .cta-banner {
-  background:
-    radial-gradient(60% 100% at 90% 0%, rgba(215, 106, 74, .35), transparent 60%),
-    radial-gradient(60% 100% at 0% 100%, rgba(46, 125, 91, .35), transparent 60%),
-    linear-gradient(135deg, var(--c-teal-900), #0e3d3a);
-  color: #fbf7ee;
+  background: #000000;
+  color: #e4e4e4;
   border-radius: var(--radius-lg);
   padding: clamp(2.5rem, 5vw, 4.5rem);
   display: grid;
@@ -680,13 +680,14 @@ p.lead {
   gap: var(--s-7);
   position: relative;
   overflow: hidden;
+  border: 1px solid var(--c-line);
 }
 .cta-banner h2 {
-  color: #fbf7ee;
+  color: #e4e4e4;
   margin-bottom: var(--s-4);
 }
 .cta-banner p {
-  color: rgba(251, 247, 238, .85);
+  color: rgba(228, 228, 228, .75);
   margin-bottom: var(--s-5);
 }
 .cta-actions { display: flex; gap: .8rem; flex-wrap: wrap; }
@@ -766,9 +767,7 @@ p.lead {
 .page-hero {
   padding: 11rem 0 5rem;
   text-align: center;
-  background:
-    radial-gradient(60% 80% at 50% 0%, rgba(215, 106, 74, .12), transparent 70%),
-    var(--c-bg);
+  background: var(--c-bg);
   border-bottom: 1px solid var(--c-line);
 }
 .page-hero h1 {
@@ -972,8 +971,8 @@ p.lead {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--c-teal-900);
-  color: rgba(251, 247, 238, .8);
+  background: #000000;
+  color: rgba(228, 228, 228, .8);
   padding: var(--s-9) 0 var(--s-5);
 }
 .footer-grid {
